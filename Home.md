@@ -9,6 +9,17 @@ Prototypes
   - cities
   - invest "buttons"
   - payout function
+    - depends on:
+      - war/peace time
+      - production of all other resources
+      - market share of players
+      - max demand
+  - army button
+    - click button to buy "units"
+    - start "war" once you have enough units (e.g. >10)
+    - "war" lasts for 30-60 seconds, winner is who has more units at the end
+    - "units" destroyed based on relative army sizes
+    - winner may may get cities (nearest the border) from the loser
 
 - Version 2
   - Roads
