@@ -3,9 +3,14 @@ Brainstorming
 
 Prototype features
 ------------------
-- 2D map
-- point resources
-- cities
+- Version 1
+  - 2D map
+  - point resources
+  - cities
+
+- Version 2
+  - Roads
+  - distributed resources
 
 Resource features
 -----------------
