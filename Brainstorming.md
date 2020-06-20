@@ -36,57 +36,8 @@ Goals:
 - early/mid/late game
 - help/hurt other resources
 
-Types:
-- Core:
-  - Food
-    - Grains
-    - Livestock
-    - Produce (Fruit/Nuts/Vegetables)
-    - Dairy
-  - Ore/Mining
-    - Precious metals
-    - Iron
-    - etc.?
-  - Lumber
-  - Oil/Petroleum
-    - Solar/renewable
-    - Fusion
 
-- Specialty:
-  - Salt
-  - Spices
-  - Dyes
-  - Aluminum
-  - Uranium
-  - Rubber
-  - Glass
-  - Tobacco
-  - Copper
-  - Coffee
-
-- Manufactured:
-  - Clothes/textiles
-  - Automobiles
-  - Paper
-  - Electronics
-  - Weapons
-  - Drugs/Pharmaceuticals
-  - Furniture
-  - Plastics
-  - Art
-  - Tourism
-  - Steel
-  - Jewelry
-
-- Raw:
-  - Cotton
-  - Wool
-  - Silk
-  - Toys
-  - Biotech
-
-
-
+See Google doc for updated resource information.
 
 Graph:
  
