@@ -8,6 +8,7 @@ Prototypes
   - point resources
   - cities
   - invest "buttons"
+    - increase production of resource
   - payout function
     - depends on:
       - war/peace time
