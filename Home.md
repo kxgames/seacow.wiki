@@ -40,7 +40,9 @@ Goals
 - help/hurt other resources
 
 Types:
-- 
+-
+ 
+![](https://raw.githubusercontent.com/kxgames/seacow/master/ideas/resource_graph.svg)
 
 City types
 ----------
