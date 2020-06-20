@@ -1,6 +1,3 @@
-Brainstorming
-=============
-
 Prototypes
 ----------
 - Version 1
