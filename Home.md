@@ -34,13 +34,15 @@ Resource features
 
 Resource types
 --------------
-Goals
+Goals:
 - high/low risk
 - early/mid/late game
 - help/hurt other resources
 
 Types:
--
+- ...
+
+Graph:
  
 ![](https://raw.githubusercontent.com/kxgames/seacow/master/ideas/resource_graph.svg)
 
