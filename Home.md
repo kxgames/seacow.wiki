@@ -32,6 +32,13 @@ Resource features
 - dependent resources
 - monopoly bonus
 
+Resource types
+--------------
+Goals
+- high/low risk
+- early/mid/late game
+- help/hurt other resources
+
 City types
 ----------
 - Normal (e.g. to collect resources)
