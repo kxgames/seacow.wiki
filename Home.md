@@ -39,6 +39,9 @@ Goals
 - early/mid/late game
 - help/hurt other resources
 
+Types:
+- 
+
 City types
 ----------
 - Normal (e.g. to collect resources)
